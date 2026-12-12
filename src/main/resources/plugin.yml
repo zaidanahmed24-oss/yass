@@ -1,0 +1,24 @@
+name: WardenRod
+version: '${version}'
+main: com.example.wardenrod.WardenRodPlugin
+api-version: '1.21'
+description: Single-use fishing rods - Warden, PvP Kit and Army.
+author: You
+
+commands:
+  rods:
+    description: Open the fishing rods GUI, or open/give from console.
+    usage: |
+      /rods                                - open the GUI (players)
+      /rods open <player>                  - open the GUI for a player
+      /rods give <player> <warden|kit|army> - give a rod directly
+    aliases: [wardenrod, wrod, fishingrods]
+    permission: rods.use
+
+permissions:
+  rods.use:
+    description: Use /rods and open the GUI.
+    default: op
+  rods.others:
+    description: Open the GUI for / give rods to other players.
+    default: op
